@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.33",
-  "versionCode": 33,
+  "versionName": "1.0.34",
+  "versionCode": 34,
   "tagName": "son-surum",
   "apkUrl": "https://github.com/sevgi725/erisilebilirdunyaatlasi-releases/releases/download/son-surum/erisilebilirdunyaatlasi-latest.apk",
   "releaseUrl": "https://github.com/sevgi725/erisilebilirdunyaatlasi-releases/releases/tag/son-surum",
-  "sizeBytes": 55766699,
-  "sha256": "6a2e2894ec485afaadb341ec531a31fdeb0c55667c02faaf144649835ef97823"
+  "sizeBytes": 55822659,
+  "sha256": "43df725ebbdb74d8f13ef1b51726351b58d0a0f8011c8bb79a8eb9c3538244f4"
 }
