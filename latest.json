@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.59",
-  "versionCode": 59,
+  "versionName": "1.0.60",
+  "versionCode": 60,
   "minimumSürüm": "",
   "changes": "Geo hareketi, pusula hedefi, yürüme çubuğu ve güncelleme akışı iyileştirildi.",
   "tagName": "son-surum",
   "apkUrl": "https://github.com/sevgi725/erisilebilirdunyaatlasi-releases/releases/download/son-surum/erisilebilirdunyaatlasi-latest.apk",
   "releaseUrl": "https://github.com/sevgi725/erisilebilirdunyaatlasi-releases/releases/tag/son-surum",
-  "sizeBytes": 56023315,
-  "sha256": "3eb5c9e9b25f99926877c782f48f8370d7d7b9291aed62e648d595f99010668c"
+  "sizeBytes": 56326187,
+  "sha256": "9ef376e5472284af8ada9f19f851fd3e1be5280999e967fa8b3734dd2e9ac664"
 }
